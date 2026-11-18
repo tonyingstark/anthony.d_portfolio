@@ -197,6 +197,15 @@
   .reel .v::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:34px;transform:translate(-50%,-50%);border-radius:50%;
     background:rgba(255,255,255,.85) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%23111'/%3E%3C/svg%3E") center/18px no-repeat}
 
+  .reel figure{margin:0}
+  .vid{cursor:pointer}
+  .vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#2f3830}
+  .vid::after{z-index:2;transition:opacity .25s,transform .25s}
+  .vid.playing::after{opacity:0;transform:translate(-50%,-50%) scale(.7)}
+  .vid.sound::before{content:"♪ sound on";position:absolute;top:8px;right:8px;z-index:2;font-size:10px;font-weight:600;background:rgba(255,255,255,.88);color:var(--ink);border-radius:99px;padding:3px 8px}
+  .vid figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 10px 10px;font-size:11px;font-weight:500;line-height:1.3;color:#fff;
+    background:linear-gradient(transparent,rgba(0,0,0,.65))}
+
   /* ---------- TOOLS ---------- */
   .tools{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
   .tool-group{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
@@ -433,14 +442,14 @@
         <!-- AI -->
         <div class="card wide" data-cat="video">
           <div class="reel">
-            <div class="v"><div class="img" style="background-image:url('assets/ai/1.jpg')"></div></div>
-            <div class="v"><div class="img" style="background-image:url('assets/ai/2.jpg')"></div></div>
-            <div class="v"><div class="img" style="background-image:url('assets/ai/3.jpg')"></div></div>
-            <div class="v"><div class="img" style="background-image:url('assets/ai/4.jpg')"></div></div>
-            <div class="v"><div class="img" style="background-image:url('assets/ai/5.jpg')"></div></div>
-            <div class="v"><div class="img" style="background-image:url('assets/ai/6.jpg')"></div></div>
+            <figure class="v vid"><video src="assets/ai/arthritis-wes-anderson.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Arthritis ad in a Wes Anderson style"></video><figcaption>Arthritis · Wes Anderson style</figcaption></figure>
+            <figure class="v vid"><video src="assets/ai/claymation-knee-pain.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Claymation knee pain ad"></video><figcaption>Knee pain · Claymation</figcaption></figure>
+            <figure class="v vid"><video src="assets/ai/claymation-hip-conditions.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Claymation hip conditions ad"></video><figcaption>Hip conditions · Claymation</figcaption></figure>
+            <figure class="v vid"><video src="assets/ai/claymation-fractures.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Claymation fractures, injuries and tears ad"></video><figcaption>Fractures &amp; tears · Claymation</figcaption></figure>
+            <figure class="v vid"><video src="assets/ai/cryorigen-parkinsons.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Cryorigen Parkinson's Meta ad"></video><figcaption>Parkinson’s · Meta ad</figcaption></figure>
+            <figure class="v vid"><video src="assets/ai/kindora-autism.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Kindora autism Meta ad"></video><figcaption>Autism · Meta ad</figcaption></figure>
           </div>
-          <div class="meta"><div><h3>AI creatives</h3><p>AI-assisted ad creatives and product visuals, edited for paid social.</p><div class="tags"><span class="pill">AI video</span><span class="pill">Ads</span></div></div></div>
+          <div class="meta"><div><h3>AI creatives</h3><p>AI-generated health &amp; wellness ad creatives — claymation, cinematic and captioned Meta ads, edited for paid social. Hover to preview, click to play with sound.</p><div class="tags"><span class="pill">AI video</span><span class="pill">Claymation</span><span class="pill">Meta ads</span></div></div></div>
         </div>
       </div>
     </section>
@@ -530,6 +539,23 @@
     const f=b.dataset.f;
     document.querySelectorAll('.work .card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f));
   }));
+
+  // video reel: hover = muted preview, click = play with sound (only one at a time)
+  const vids=[...document.querySelectorAll('.vid')];
+  const stop=(f)=>{const v=f.querySelector('video');v.pause();v.muted=true;f.classList.remove('playing','sound')};
+  const hoverable=matchMedia('(hover:hover)').matches;
+  vids.forEach(f=>{
+    const v=f.querySelector('video');
+    if(hoverable){
+      f.addEventListener('mouseenter',()=>{if(!f.classList.contains('sound')){v.muted=true;v.play().then(()=>f.classList.add('playing')).catch(()=>{})}});
+      f.addEventListener('mouseleave',()=>{if(!f.classList.contains('sound'))stop(f)});
+    }
+    f.addEventListener('click',()=>{
+      if(f.classList.contains('sound')){stop(f);return}
+      vids.forEach(o=>o!==f&&stop(o));
+      v.muted=false;v.play().then(()=>f.classList.add('playing','sound')).catch(()=>{});
+    });
+  });
 
   // reveal on scroll
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
