@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anthony Desamparado — QA Engineer & Playwright Automation</title>
-<meta name="description" content="Anthony Desamparado is a QA engineer with 8+ years of experience in Playwright test automation, manual and regression testing — plus GoHighLevel funnels and UGC video.">
-<meta property="og:title" content="Anthony Desamparado — QA Engineer">
-<meta property="og:description" content="8+ years in QA: Playwright automation, E2E and regression testing, plus GHL builds and UGC video.">
+<title>Anthony D. | AI Developer & Creative Technologist</title>
+<meta name="description" content="AI-powered developer and creative technologist specializing in Claude Code development, AI debugging, Playwright MCP test automation, and AI video production and editing using Claude, Topview, ChatGPT, Arcads, and more.">
+<meta property="og:title" content="Anthony D. | AI Developer & Creative Technologist">
+<meta property="og:description" content="I use AI to build, debug, test, and create: Claude Code development, AI debugging, Playwright MCP test automation, and end-to-end AI video production.">
 <meta property="og:image" content="assets/anthony.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -106,15 +106,17 @@
   .hero .plus:nth-of-type(3){left:14px!important;bottom:14px}
 
   .hero-inner{position:relative;display:flex;flex-direction:column;align-items:center;max-width:880px;margin:0 auto}
-  .wordmark{font-weight:600;letter-spacing:-.06em;line-height:.9;font-size:clamp(76px,13vw,176px);margin-top:26px;
+  .wordmark{display:block;font-weight:600;letter-spacing:-.06em;line-height:.9;font-size:clamp(76px,13vw,176px);margin-top:26px;
     background:linear-gradient(180deg,#ffffff 35%,#7d7d7d 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
   .wordmark sup{font-size:.26em;font-weight:500;vertical-align:top;position:relative;top:.25em;margin-left:6px;color:var(--muted);-webkit-text-fill-color:var(--muted)}
-  .hero-copy{max-width:600px;margin-top:26px;font-size:clamp(16px,1.5vw,18px);color:var(--muted);line-height:1.65}
+  .hero-h1{display:flex;flex-direction:column;align-items:center;font-weight:inherit}
+  .hero-title{display:block;margin-top:22px;font-size:clamp(26px,3.4vw,42px);font-weight:500;letter-spacing:-.035em;line-height:1.15;color:#fff}
+  .hero-copy{max-width:640px;margin-top:20px;font-size:clamp(16px,1.5vw,18px);color:var(--muted);line-height:1.65}
   .hero-copy b{font-weight:400;color:var(--dim)}
   .hero-side{display:flex;flex-direction:column;align-items:center;width:100%;margin-top:34px}
-  .avail{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+  .avail{display:flex;flex-direction:column;align-items:center;gap:14px}
   .side-cap{font-size:13px;color:var(--dim)}
-  .stack{display:flex;gap:6px}
+  .stack{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
   .stack span{height:28px;padding:0 10px;border-radius:7px;display:grid;place-items:center;font-family:var(--mono);font-size:11px;font-weight:500;
     color:#d4d4d4;border:1px solid var(--line-2);background:rgba(255,255,255,.04)}
   /* photo card styled like the device mockup */
@@ -130,6 +132,9 @@
   section{padding:110px 48px;border-bottom:1px solid var(--line)}
   .head-row{display:flex;flex-direction:column;align-items:flex-start;gap:22px;margin-bottom:48px}
   .h-big{font-weight:500;letter-spacing:-.035em;line-height:1.1;font-size:clamp(32px,4.2vw,52px);max-width:760px}
+  .head-sub{max-width:620px;margin-top:-6px;font-size:17px;color:var(--muted);line-height:1.6}
+  .services .svc.svc-key{background:linear-gradient(160deg,#1c1c1c,#0d0d0d)}
+  .services .svc.svc-key .num{background:#fff;color:#0a0a0a;border-color:#fff}
 
   /* ---------- ABOUT ---------- */
   #about .head-row{align-items:center;text-align:center;margin-bottom:72px}
@@ -237,6 +242,34 @@
   .chips{display:flex;flex-direction:column;gap:2px}
   .chip{font-size:15px;color:#e5e5e5;padding:7px 0;border-bottom:1px dashed var(--line)}
   .chip:last-child{border-bottom:0}
+  .chip.key{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin-bottom:6px;padding:6px 11px;border:1px solid #fff;border-radius:8px;
+    background:#fff;color:#0a0a0a;font-weight:600;font-size:14px}
+
+  /* ---------- AI TOOLS ---------- */
+  .ai-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .ai-group-label{grid-column:1/-1;background:var(--bg);padding:14px 24px;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
+  .ai-tool{position:relative;background:var(--panel);padding:28px 26px 30px;transition:background .3s}
+  .ai-tool:hover{background:var(--panel-2)}
+  .ai-tool h3{font-size:19px;font-weight:500;letter-spacing:-.02em;margin:18px 0 8px}
+  .ai-tool p{font-size:14.5px;color:var(--muted)}
+  .ai-mark{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:500;color:#e5e5e5;
+    border:1px solid var(--line-2);background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02))}
+  .ai-tool-key{background:linear-gradient(160deg,#1a1a1a,#0d0d0d)}
+  .ai-tool-key .ai-mark{background:#fff;color:#0a0a0a;border-color:#fff}
+  .also{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;margin-top:22px}
+  .also-label{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
+  .also-chips{display:flex;flex-wrap:wrap;gap:6px}
+  .also-chips span{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:7px;padding:4px 10px}
+
+  /* project highlight card (no screenshot) */
+  .card.highlight{position:relative;overflow:hidden;background:linear-gradient(140deg,#1a1a1a 0%,#0b0b0b 55%)}
+  .card.highlight::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;
+    background:repeating-linear-gradient(118deg,rgba(255,255,255,0) 0 46px,rgba(255,255,255,.035) 46px 48px);
+    -webkit-mask-image:linear-gradient(90deg,transparent 35%,#000);mask-image:linear-gradient(90deg,transparent 35%,#000)}
+  .card.highlight .meta{position:relative;padding:34px 34px 32px}
+  .card.highlight h3{font-size:clamp(22px,2.4vw,28px);margin-top:14px}
+  .card.highlight p{font-size:15.5px;max-width:720px}
+  .kicker{display:inline-block;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#0a0a0a;background:#fff;border-radius:6px;padding:4px 8px}
 
   /* ---------- CERTS (review-card style) ---------- */
   .certs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -271,6 +304,8 @@
   /* ---------- RESPONSIVE ---------- */
   @media (max-width:1024px){
     .tools{grid-template-columns:repeat(2,1fr)}
+    .ai-tools{grid-template-columns:repeat(2,1fr)}
+    .ai-tools>.ai-tool:nth-child(4),.ai-tools>.ai-tool:nth-child(8){grid-column:1/-1}
     .links{grid-template-columns:repeat(6,1fr)}
     .links a{grid-column:span 2}
     .links a:nth-child(n+4){grid-column:span 3}
@@ -299,7 +334,9 @@
     .stats{margin:12px -22px 0}
     .stat{padding:20px 8px}
     .stat b{font-size:30px}
-    .services,.tools,.certs{grid-template-columns:1fr}
+    .services,.tools,.certs,.ai-tools{grid-template-columns:1fr}
+    .card.highlight .meta{padding:26px 22px}
+    .head-sub{font-size:16px}
     .svc{padding:26px 22px}
     .filters{display:flex}
     .filters button{flex:1 1 auto;padding:9px 10px}
@@ -346,13 +383,13 @@
     <span class="plus" aria-hidden="true">+</span>
 
     <div class="hero-inner">
-      <span class="tag">tests · automates · ships</span>
-      <h1 class="wordmark">anthony<sup>®</sup></h1>
-      <p class="hero-copy"><b>—</b> QA engineer with 8+ years making sure software works. Playwright automation, end-to-end and regression testing — plus the GHL funnels and UGC content that help products grow.</p>
+      <span class="tag">AI developer · creative technologist</span>
+      <h1 class="hero-h1"><span class="wordmark">anthony<sup>®</sup></span><span class="hero-title">I build, debug &amp; create with <em>AI</em>.</span></h1>
+      <p class="hero-copy"><b>—</b> I use Claude Code to develop and fix software, Claude with Playwright MCP to automate browser testing, and Claude, Topview, Arcads, ChatGPT and Zuops to produce and edit complete videos — from first brief to final export.</p>
       <div class="hero-side">
         <div class="avail">
-          <span class="side-cap">8+ years in QA · remote teams</span>
-          <div class="stack" aria-hidden="true"><span>QA</span><span>E2E</span><span>GHL</span><span>UGC</span></div>
+          <div class="stack"><span>Claude Code</span><span>AI Debugging</span><span>Playwright MCP</span><span>AI Video Editing</span><span>AI Workflows</span></div>
+          <span class="side-cap">Backed by 8+ years in QA · remote teams</span>
         </div>
         <div class="glass photo-card">
           <img src="assets/anthony-hero-bw.webp" alt="Black-and-white portrait of Anthony Desamparado in a denim jacket" width="2000" height="2000">
@@ -368,16 +405,17 @@
     <section id="about">
       <div class="head-row rv">
         <span class="eyebrow">About me</span>
-        <h2 class="h-big quote">“I don’t just find bugs — I <em>automate</em> the checks, <em>protect</em> every release, and <em>build</em> what helps it grow.”</h2>
+        <h2 class="h-big quote">Where <em>AI development</em> meets <em>creative production</em>.</h2>
+        <p class="head-sub">I use AI to solve technical problems, improve software workflows, and turn creative ideas into finished digital content.</p>
       </div>
       <div class="about-grid rv">
         <div class="portrait">
           <img src="assets/anthony.png" alt="Anthony Desamparado smiling, arms crossed" loading="lazy">
         </div>
         <div class="about-text">
-          <p>I’m a QA engineer with 8+ years of experience — from manual store testing at Piggy (acquired by Klarna) to Playwright test automation for remote teams at Theoria Medical and Project Assistant.</p>
-          <p>I write reliable end-to-end tests, run regression and cross-browser checks, and report bugs clearly so teams can ship with confidence. Alongside QA, I build GoHighLevel websites, funnels and CRM automations and edit short-form UGC video — so I understand the product side as well as the testing side.</p>
-          <p>With a background in Meta ads management and user-experience optimisation, I focus on clean, efficient work that supports real business growth.</p>
+          <p>I’m an AI-powered developer and creative technologist who uses AI to solve real problems and deliver finished work. On the development side, I work with Claude Code to explore codebases, troubleshoot issues, fix bugs and improve applications. At Project Assistant, I used Claude Code to help find and fix bugs, and Claude with Playwright MCP for automated browser testing.</p>
+          <p>On the creative side, I produce AI-powered videos with Topview, Arcads, ChatGPT and Zuops — and I use Claude as my central workspace to run complete video editing workflows, from planning and asset preparation to editing and final delivery.</p>
+          <p>It all rests on 8+ years in QA, from manual store testing at Piggy (acquired by Klarna) to remote QA roles at Theoria Medical and Project Assistant — plus GoHighLevel websites and funnels. My approach is simple: choose the right AI tools for the job, and turn ideas into working solutions and finished creative work.</p>
           <div class="stats">
             <div class="stat"><b>8+</b><span>Years in QA</span></div>
             <div class="stat"><b>5</b><span>Teams shipped with</span></div>
@@ -391,13 +429,16 @@
     <section id="services">
       <div class="head-row rv">
         <span class="eyebrow">What I do</span>
-        <h2 class="h-big"><em>Quality</em> first — then everything around it.</h2>
+        <h2 class="h-big">What I build, fix &amp; <em>create</em> with AI.</h2>
+        <p class="head-sub">Combining AI development, automated testing and creative production to turn complex tasks into practical results.</p>
       </div>
       <div class="services rv">
-        <article class="svc"><span class="num">01</span><h3>QA &amp; test automation</h3><p>Playwright end-to-end suites, cross-browser runs on Sauce Labs and tests that fit into your CI.</p></article>
-        <article class="svc"><span class="num">02</span><h3>Manual &amp; regression testing</h3><p>Exploratory, functional and regression testing with clear, reproducible bug reports.</p></article>
-        <article class="svc"><span class="num">03</span><h3>GHL websites &amp; funnels</h3><p>GoHighLevel and Lovable builds, CRM pipelines and automations — tested before they launch.</p></article>
-        <article class="svc"><span class="num">04</span><h3>UGC &amp; AI video</h3><p>Short-form UGC edits and AI creatives built for Reels, TikTok and paid social.</p></article>
+        <article class="svc"><span class="num">01</span><h3>Claude Code development</h3><p>Developing, modifying and improving projects with Claude Code — exploring existing codebases, implementing changes and troubleshooting technical issues.</p></article>
+        <article class="svc"><span class="num">02</span><h3>AI debugging &amp; bug fixing</h3><p>Identifying and resolving software issues with Claude Code, from investigating unexpected behavior to implementing fixes that make applications more reliable.</p></article>
+        <article class="svc"><span class="num">03</span><h3>AI test automation</h3><p>Using Claude with Playwright MCP to drive real browsers, interact with web applications and verify functionality through AI-assisted testing workflows.</p></article>
+        <article class="svc"><span class="num">04</span><h3>AI video production</h3><p>Creating AI-powered ads, promotional videos and UGC content with tools like Topview, Arcads, ChatGPT and Zuops.</p></article>
+        <article class="svc svc-key"><span class="num">05</span><h3>End-to-end AI video editing</h3><p>Running the whole edit inside Claude — organizing assets, interpreting creative direction, then assembling, refining and delivering the finished video. In my workflow, Claude isn’t just a writing assistant; it’s where the edit happens.</p></article>
+        <article class="svc"><span class="num">06</span><h3>AI workflow integration</h3><p>Combining multiple AI platforms into efficient workflows that simplify complex tasks across development, testing and creative projects.</p></article>
       </div>
     </section>
 
@@ -405,21 +446,34 @@
     <section id="work">
       <div class="head-row rv">
         <span class="eyebrow">Selected work</span>
-        <h2 class="h-big">Recent projects, <em>real</em> results.</h2>
+        <h2 class="h-big">Selected projects &amp; <em>AI-powered</em> work.</h2>
+        <p class="head-sub">Real-world development, debugging, test automation and creative production — and the tools behind each one.</p>
       </div>
 
       <div class="filters rv" role="tablist" aria-label="Filter projects">
         <button class="on" data-f="all">All</button>
-        <button data-f="qa">QA automation</button>
+        <button data-f="qa">AI dev &amp; QA</button>
         <button data-f="web">Websites &amp; funnels</button>
-        <button data-f="video">Video &amp; UGC</button>
+        <button data-f="video">AI video</button>
       </div>
 
       <div class="work rv">
+        <!-- PROJECT ASSISTANT: experience highlight (no screenshots of internal work) -->
+        <div class="card wide highlight" data-cat="qa">
+          <div class="meta">
+            <div>
+              <span class="kicker">Experience highlight</span>
+              <h3>Project Assistant — AI-Assisted Development &amp; Testing</h3>
+              <p>Worked with Claude Code to investigate and fix software bugs, and used Claude with Playwright MCP to support automated browser testing. Practical experience applying AI to real software troubleshooting and QA workflows.</p>
+              <div class="tags"><span class="pill">Claude Code</span><span class="pill">AI debugging</span><span class="pill">Playwright MCP</span><span class="pill">Browser automation</span></div>
+            </div>
+          </div>
+        </div>
+
         <!-- QA -->
         <a class="card" data-cat="qa" href="https://github.com/tonyingstark/saucelabs_automated_tests" target="_blank" rel="noopener">
           <div class="thumb code"><div class="img" style="background-image:url('assets/work/saucelabs-swag-labs.webp')" role="img" aria-label="Swag Labs demo store tested with Playwright on Sauce Labs"></div></div>
-          <div class="meta"><div><h3>Sauce Labs Playwright Automation</h3><p>End-to-end Playwright suite running cross-browser on Sauce Labs. View the code on GitHub.</p><div class="tags"><span class="pill">Playwright</span><span class="pill">Sauce Labs</span><span class="pill">GitHub</span></div></div><span class="arrow">↗</span></div>
+          <div class="meta"><div><h3>Sauce Labs Playwright Automation</h3><p>End-to-end Playwright test suite for the Swag Labs demo store, running cross-browser on Sauce Labs. View the code on GitHub.</p><div class="tags"><span class="pill">Playwright</span><span class="pill">Sauce Labs</span><span class="pill">GitHub</span></div></div><span class="arrow">↗</span></div>
         </a>
         <a class="card" data-cat="qa" href="https://github.com/tonyingstark/pw_test_helloprint" target="_blank" rel="noopener">
           <div class="thumb code"><div class="img" style="background-image:url('assets/work/helloprint.webp')" role="img" aria-label="HelloPrint online printing store homepage"></div></div>
@@ -436,7 +490,7 @@
             <figure class="v vid"><video src="assets/ugc/why-people-explore-stem-cells.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Why more people are exploring stem cell therapy video"></video><figcaption>Why more people explore stem cells</figcaption></figure>
             <figure class="v vid"><video src="assets/ugc/meta-ad-remake.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Meta ad remake video"></video><figcaption>Meta ad remake</figcaption></figure>
           </div>
-          <div class="meta"><div><h3>Short-form video &amp; UGC</h3><p>Hook-first UGC edits for health and regenerative-medicine brands — top- and bottom-of-funnel videos with captions, pacing and sound design for Reels and TikTok. Hover to preview, click to play with sound.</p><div class="tags"><span class="pill">UGC</span><span class="pill">Reels</span><span class="pill">TikTok</span></div></div></div>
+          <div class="meta"><div><h3>Short-form video &amp; UGC</h3><p>Hook-first UGC edits for health and regenerative-medicine brands — top- and bottom-of-funnel videos with captions, pacing and sound design for Reels and TikTok, made with tools including Zuops and CapCut. Hover to preview, click to play with sound.</p><div class="tags"><span class="pill">UGC</span><span class="pill">Zuops</span><span class="pill">CapCut</span><span class="pill">Reels</span></div></div></div>
         </div>
 
         <!-- WEB -->
@@ -450,7 +504,7 @@
         </a>
         <a class="card" data-cat="web" href="https://web.worldsstemcell.com/" target="_blank" rel="noopener">
           <div class="thumb"><div class="img" style="background-image:url('assets/work/lovable-website-world-stemcells.webp')" role="img" aria-label="World Stemcells webinar website built in Lovable"></div></div>
-          <div class="meta"><div><h3>Lovable Website Build</h3><p>World Stemcells — webinar landing page</p></div><span class="arrow">↗</span></div>
+          <div class="meta"><div><h3>Lovable Website Build</h3><p>World Stemcells — webinar landing page built with Lovable’s AI builder</p></div><span class="arrow">↗</span></div>
         </a>
         <a class="card" data-cat="web" href="https://www.figma.com/proto/ZcFNjZRr4A4gRBZu6Vy7ai/ReelTalk?node-id=2-2&amp;p=f&amp;t=fz8Ahq9vpsNi2pPO-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1" target="_blank" rel="noopener">
           <div class="thumb"><div class="img" style="background-image:url('assets/work/responsive-web-design-reeltalk.webp')" role="img" aria-label="ReelTalk movie review website design in Figma"></div></div>
@@ -467,7 +521,7 @@
             <figure class="v vid"><video src="assets/ai/cryorigen-parkinsons.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Cryorigen Parkinson's Meta ad"></video><figcaption>Parkinson’s · Meta ad</figcaption></figure>
             <figure class="v vid"><video src="assets/ai/kindora-autism.mp4#t=0.5" preload="metadata" playsinline loop muted aria-label="Kindora autism Meta ad"></video><figcaption>Autism · Meta ad</figcaption></figure>
           </div>
-          <div class="meta"><div><h3>AI creatives</h3><p>AI-generated health &amp; wellness ad creatives — claymation, cinematic and captioned Meta ads, edited for paid social. Hover to preview, click to play with sound.</p><div class="tags"><span class="pill">AI video</span><span class="pill">Claymation</span><span class="pill">Meta ads</span></div></div></div>
+          <div class="meta"><div><h3>AI creatives</h3><p>AI-generated health &amp; wellness ad creatives — claymation, cinematic and captioned Meta ads, produced and edited end to end with AI video tools for paid social. Hover to preview, click to play with sound.</p><div class="tags"><span class="pill">AI video</span><span class="pill">Claymation</span><span class="pill">Meta ads</span></div></div></div>
         </div>
       </div>
     </section>
@@ -487,17 +541,41 @@
       </div>
     </section>
 
-    <!-- TOOLS -->
-    <section id="tools">
+    <!-- SKILLS -->
+    <section id="skills">
       <div class="head-row rv">
-        <span class="eyebrow">Toolkit</span>
-        <h2 class="h-big">The <em>stack</em> behind the work.</h2>
+        <span class="eyebrow">Skills</span>
+        <h2 class="h-big">Skills, organized by <em>what I deliver</em>.</h2>
+        <p class="head-sub">Hands-on capabilities across AI development, testing, video production and the workflows that connect them.</p>
       </div>
       <div class="tools rv">
-        <div class="tool-group"><h4>Websites &amp; CRM</h4><div class="chips"><span class="chip">GoHighLevel</span><span class="chip">Lovable</span><span class="chip">WordPress</span><span class="chip">Canva Sites</span></div></div>
-        <div class="tool-group"><h4>QA &amp; testing</h4><div class="chips"><span class="chip">Playwright</span><span class="chip">Sauce Labs</span><span class="chip">GitHub</span><span class="chip">Postman</span></div></div>
-        <div class="tool-group"><h4>Video &amp; design</h4><div class="chips"><span class="chip">CapCut</span><span class="chip">Premiere Pro</span><span class="chip">Canva</span><span class="chip">Figma</span></div></div>
-        <div class="tool-group"><h4>AI &amp; productivity</h4><div class="chips"><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Notion</span><span class="chip">ClickUp</span></div></div>
+        <div class="tool-group"><h4>AI development &amp; debugging</h4><div class="chips"><span class="chip key">Claude Code</span><span class="chip">AI-assisted coding</span><span class="chip">Codebase exploration</span><span class="chip">Bug identification &amp; fixing</span><span class="chip">AI-assisted debugging</span><span class="chip">Code troubleshooting</span><span class="chip">Code modification &amp; improvement</span></div></div>
+        <div class="tool-group"><h4>AI test automation &amp; QA</h4><div class="chips"><span class="chip key">Playwright MCP</span><span class="chip">Claude-assisted test automation</span><span class="chip">Browser automation</span><span class="chip">Automated functional testing</span><span class="chip">AI-assisted QA workflows</span><span class="chip">Application testing &amp; debugging</span></div></div>
+        <div class="tool-group"><h4>AI video production &amp; editing</h4><div class="chips"><span class="chip key">End-to-end video production</span><span class="chip">AI video generation</span><span class="chip">AI video editing</span><span class="chip">AI UGC ad creation</span><span class="chip">AI product videos</span><span class="chip">Scripting &amp; storyboarding</span><span class="chip">Creative direction</span><span class="chip">Video post-production</span></div></div>
+        <div class="tool-group"><h4>AI workflow orchestration</h4><div class="chips"><span class="chip key">Multi-tool AI workflows</span><span class="chip">Prompt engineering</span><span class="chip">AI-assisted research</span><span class="chip">Workflow planning</span><span class="chip">Creative workflow management</span><span class="chip">AI-powered productivity</span><span class="chip">End-to-end project execution</span></div></div>
+      </div>
+    </section>
+
+    <!-- AI TOOLS -->
+    <section id="tools">
+      <div class="head-row rv">
+        <span class="eyebrow">AI tools &amp; platforms</span>
+        <h2 class="h-big">The AI tools behind my <em>workflow</em>.</h2>
+        <p class="head-sub">Combining AI platforms for software development, automated testing, video production and creative execution.</p>
+      </div>
+      <div class="ai-tools rv">
+        <div class="ai-group-label">Development &amp; AI assistance</div>
+        <article class="ai-tool ai-tool-key"><span class="ai-mark">Cl</span><h3>Claude &amp; Claude Code</h3><p>My central environment for coding, debugging, problem-solving — and for executing complete video editing workflows.</p></article>
+        <article class="ai-tool ai-tool-key"><span class="ai-mark">Pw</span><h3>Playwright MCP</h3><p>Browser automation connected to Claude, used to drive real browsers and test application functionality.</p></article>
+        <article class="ai-tool"><span class="ai-mark">Gp</span><h3>ChatGPT</h3><p>Research, brainstorming, scripting, content development and problem-solving.</p></article>
+        <div class="ai-group-label">Video &amp; creative production</div>
+        <article class="ai-tool"><span class="ai-mark">Tv</span><h3>Topview AI</h3><p>AI video creation, UGC advertisements, product videos and editing workflows.</p></article>
+        <article class="ai-tool"><span class="ai-mark">Ar</span><h3>Arcads AI</h3><p>AI-generated actors and UGC-style advertisements.</p></article>
+        <article class="ai-tool"><span class="ai-mark">Zu</span><h3>Zuops</h3><p>AI-assisted creative and video production workflows.</p></article>
+      </div>
+      <div class="also rv">
+        <span class="also-label">Also in my stack</span>
+        <div class="also-chips"><span>Playwright</span><span>Sauce Labs</span><span>GitHub</span><span>Postman</span><span>GoHighLevel</span><span>Lovable</span><span>WordPress</span><span>Canva Sites</span><span>CapCut</span><span>Premiere Pro</span><span>Canva</span><span>Figma</span><span>Notion</span><span>ClickUp</span><span>Other AI creative platforms</span></div>
       </div>
     </section>
 
@@ -525,10 +603,10 @@
   <div class="contact" id="contact">
     <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <span class="eyebrow">Get in touch</span>
-    <h2>Let’s ship <em>something</em><br>that works.</h2>
+    <h2>Let’s build <em>something</em><br>with AI.</h2>
     <div class="contact-grid">
       <div>
-        <p class="lead">Need your tests automated, a release you can trust, or a funnel built and checked? I reply within a day.</p>
+        <p class="lead">Need help developing a project with Claude Code, debugging an application, automating browser tests, or creating AI-powered video content? Let’s work together — I reply within a day.</p>
         <a href="mailto:desamparadoanthony@gmail.com" class="btn">Email me →</a>
       </div>
       <div class="links">
@@ -539,7 +617,7 @@
         <a href="https://drive.google.com/file/d/1GoRSdleYeSStJNsx7h0dpdoLx5BPMfkj/view?usp=sharing" target="_blank" rel="noopener">Résumé <span>View ↗</span></a>
       </div>
     </div>
-    <footer><span>© 2026 Anthony Desamparado</span><span>QA Automation · GHL · UGC</span></footer>
+    <footer><span>© 2026 Anthony Desamparado</span><span>AI development · Test automation · AI video</span></footer>
   </div>
 
 </div>
